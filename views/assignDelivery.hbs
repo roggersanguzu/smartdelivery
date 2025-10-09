@@ -1,0 +1,33 @@
+<h3 class="fw-bold mb-3">Assign Delivery</h3>
+<form action="/manager/assign" method="POST" class="card p-4 shadow-sm">
+  <div class="mb-3">
+    <label>Select Delivery Personnel</label>
+    <select name="personnelId" class="form-control" required>
+      {{#each personnel}}
+        <option value="{{id}}">{{name}}</option>
+      {{/each}}
+    </select>
+  </div>
+
+  <div class="mb-3">
+    <label>Delivery Landmark or Area</label>
+    <input
+      type="text"
+      name="location"
+      class="form-control"
+      placeholder="e.g. Near Kencom Stage"
+      required
+    />
+  </div>
+
+  <div class="mb-3">
+    <label>Priority</label>
+    <select name="priority" class="form-control" required>
+      <option>High</option>
+      <option>Medium</option>
+      <option>Low</option>
+    </select>
+  </div>
+
+  <button class="btn btn-primary">Assign Delivery</button>
+</form>

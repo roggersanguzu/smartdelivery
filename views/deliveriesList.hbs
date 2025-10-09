@@ -1,0 +1,11 @@
+<h3>All Deliveries</h3>
+<table class="table table-bordered">
+  <thead><tr><th>ID</th><th>Location</th><th>Priority</th><th>Status</th><th
+      >Assigned To</th></tr></thead>
+  <tbody>
+    {{#each deliveries}}
+      <tr><td>{{id}}</td><td>{{location}}</td><td>{{priority}}</td><td
+        >{{status}}</td><td>{{assignedTo}}</td></tr>
+    {{/each}}
+  </tbody>
+</table>

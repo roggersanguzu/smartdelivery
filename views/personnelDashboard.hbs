@@ -1,0 +1,26 @@
+<h2 class="fw-bold text-center mb-3">My Deliveries</h2>
+<table class="table table-striped">
+  <thead>
+    <tr><th>Location</th><th>Priority</th><th>Status</th><th>Update</th></tr>
+  </thead>
+  <tbody>
+    {{#each deliveries}}
+      <tr>
+        <td>{{location}}</td>
+        <td><span class="badge {{#if (eq priority 'High')}}bg-danger{{else if (eq priority 'Medium')}}bg-warning{{else}}bg-success{{/if}}">{{priority}}</span></td>
+        <td>{{status}}</td>
+        <td>
+          <form action="/personnel/update/{{id}}" method="POST" class="d-flex">
+            <select name="status" class="form-select form-select-sm me-2">
+              <option>Pending</option>
+              <option>In Transit</option>
+              <option>Delivered</option>
+              <option>Failed</option>
+            </select>
+            <button class="btn btn-sm btn-primary">Update</button>
+          </form>
+        </td>
+      </tr>
+    {{/each}}
+  </tbody>
+</table>

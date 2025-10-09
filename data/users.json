@@ -1,0 +1,30 @@
+[
+  {
+    "id": "1",
+    "role": "admin",
+    "name": "Main Admin",
+    "username": "admin",
+    "password": "1234"
+  },
+  {
+    "id": "2",
+    "role": "manager",
+    "name": "John Manager",
+    "username": "john",
+    "password": "manager123"
+  },
+  {
+    "id": "3",
+    "role": "personnel",
+    "name": "David Rider",
+    "username": "david",
+    "password": "deliver123"
+  },
+  {
+    "id": "1c9bd189-7d8f-41e0-be03-f2bff6d61672",
+    "role": "manager",
+    "name": "Roggers",
+    "username": "Anguzu",
+    "password": "1234"
+  }
+]

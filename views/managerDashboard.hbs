@@ -1,0 +1,24 @@
+<h2 class="fw-bold text-center mb-3">Manager Dashboard</h2>
+
+<div class="text-center mb-4">
+  <a href="/manager/assign" class="btn btn-success">Assign New Delivery</a>
+</div>
+
+<div class="card p-3 shadow-sm">
+  <h5>All Deliveries</h5>
+  <table class="table table-bordered mt-3">
+    <thead>
+      <tr><th>Location</th><th>Priority</th><th>Status</th><th>Assigned To</th></tr>
+    </thead>
+    <tbody>
+      {{#each deliveries}}
+        <tr>
+          <td>{{location}}</td>
+          <td><span class="badge {{#if (eq priority 'High')}}bg-danger{{else if (eq priority 'Medium')}}bg-warning{{else}}bg-success{{/if}}">{{priority}}</span></td>
+          <td>{{status}}</td>
+          <td>{{assignedTo}}</td>
+        </tr>
+      {{/each}}
+    </tbody>
+  </table>
+</div>
